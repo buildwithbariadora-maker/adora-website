@@ -317,6 +317,13 @@ footer{background:var(--black);padding:32px 0;}
   .about{padding:64px 0;}
   .live-badge{position:static;display:inline-block;margin-bottom:12px;}
 }
+
+/* Life coaching campaign row */
+.lc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;justify-items:center;align-items:center;}
+.lc-phone{width:200px;}
+.lc-sum{grid-column:span 2;justify-self:start;max-width:420px;}
+@media(max-width:1024px){.lc-sum{grid-column:1/-1;justify-self:center;text-align:center;}}
+@media(max-width:768px){.lc-grid{grid-template-columns:repeat(2,1fr);gap:20px;}.lc-phone{width:150px;}}
 </style>
 </head>
 
@@ -1141,6 +1148,50 @@ footer{background:var(--black);padding:32px 0;}
         </div>
         <p style="font-size:.63rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);text-align:center;margin-top:12px;">Ego Store · 16K Reach</p>
       </div>
+        </div>
+      </div>
+
+      <!-- Row 3: Life coaching / personal development (client name blurred) -->
+      <div style="margin-top:40px;">
+        <p style="font-size:.7rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gray);margin-bottom:24px;padding-bottom:10px;border-bottom:1px solid var(--border);">
+          Life Coaching &amp; Personal Development — Lead Generation Campaign
+        </p>
+        <div class="lc-grid">
+          <div style="display:flex;flex-direction:column;align-items:center;">
+        <div class="lc-phone" style="position:relative;background:#111;border-radius:36px;padding:14px 10px 18px;box-shadow:0 0 0 1.5px #333,0 0 0 3px #1a1a1a,0 24px 60px rgba(0,0,0,.22);">
+          <div style="position:absolute;left:-3px;top:72px;width:3px;height:28px;background:#2a2a2a;border-radius:2px 0 0 2px;box-shadow:0 36px 0 #2a2a2a,0 66px 0 #2a2a2a;"></div>
+          <div style="position:absolute;right:-3px;top:96px;width:3px;height:40px;background:#2a2a2a;border-radius:0 2px 2px 0;"></div>
+          <div style="width:70px;height:22px;background:#111;border-radius:0 0 14px 14px;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;gap:5px;">
+            <div style="width:7px;height:7px;background:#222;border-radius:50%;border:1.5px solid #333;"></div>
+            <div style="width:3px;height:3px;background:#1a3a4a;border-radius:50%;"></div>
+          </div>
+          <div style="width:100%;aspect-ratio:9/19.5;background:#1a1a1a;border-radius:20px;overflow:hidden;">
+            <img src="images/client-leads-1.png" alt="Meta lead campaign: 449 leads at ₦629.64 cost per lead" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;">
+          </div>
+          <div style="width:32px;height:4px;background:#333;border-radius:3px;margin:8px auto 0;"></div>
+        </div>
+        <p style="font-size:.63rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);text-align:center;margin-top:12px;">449 Leads · ₦630 CPL</p>
+      </div>
+          <div style="display:flex;flex-direction:column;align-items:center;">
+        <div class="lc-phone" style="position:relative;background:#111;border-radius:36px;padding:14px 10px 18px;box-shadow:0 0 0 1.5px #333,0 0 0 3px #1a1a1a,0 24px 60px rgba(0,0,0,.22);">
+          <div style="position:absolute;left:-3px;top:72px;width:3px;height:28px;background:#2a2a2a;border-radius:2px 0 0 2px;box-shadow:0 36px 0 #2a2a2a,0 66px 0 #2a2a2a;"></div>
+          <div style="position:absolute;right:-3px;top:96px;width:3px;height:40px;background:#2a2a2a;border-radius:0 2px 2px 0;"></div>
+          <div style="width:70px;height:22px;background:#111;border-radius:0 0 14px 14px;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;gap:5px;">
+            <div style="width:7px;height:7px;background:#222;border-radius:50%;border:1.5px solid #333;"></div>
+            <div style="width:3px;height:3px;background:#1a3a4a;border-radius:50%;"></div>
+          </div>
+          <div style="width:100%;aspect-ratio:9/19.5;background:#1a1a1a;border-radius:20px;overflow:hidden;">
+            <img src="images/client-leads-2.png" alt="Meta lead campaign: 472 leads at ₦524.98 cost per lead" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;">
+          </div>
+          <div style="width:32px;height:4px;background:#333;border-radius:3px;margin:8px auto 0;"></div>
+        </div>
+        <p style="font-size:.63rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);text-align:center;margin-top:12px;">472 Leads · ₦525 CPL</p>
+      </div>
+          <div class="lc-sum">
+            <div style="font-family:var(--serif);font-size:3.4rem;font-weight:600;color:var(--gold);line-height:1;">921</div>
+            <p style="font-size:.7rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--black);margin-top:8px;">921 leads | ₦525–₦630 cost per lead</p>
+            <p style="font-size:.92rem;color:var(--gray);line-height:1.8;font-weight:300;margin-top:14px;">Two Meta lead-form campaigns for a life coaching and personal development brand, with over ₦530,000 in ad spend managed.</p>
+          </div>
         </div>
       </div>
     </div>
